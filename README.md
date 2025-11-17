@@ -24,3 +24,7 @@ A simple React app built with Vite that showcases my travel bucket list.
 ```bash
 git clone https://github.com/<your-username>/dream-travel-destinations.git
 cd dream-travel-destinations
+
+GitHub link : https://github.com/Ibrahim-Hafeez/travel_Hafeez.git
+
+Live deployment URL : https://travel-hafeez.vercel.app/
